@@ -1,0 +1,116 @@
+================================================================================
+                            LalandeOS — LICENSES
+================================================================================
+
+LalandeOS is distributed under a dual licensing model, similar in
+structure to the Android Open Source Project (AOSP) and Google Mobile
+Services (GMS) relationship:
+
+  ------------------------------------------------------------------------
+  | LalandeOS Core                | LalandeOS Application Platform       |
+  | (open source)                 | (commercial)                         |
+  |-------------------------------+--------------------------------------|
+  | License: Apache License 2.0   | License: LalandeOS Commercial License|
+  | File: LICENSE-APACHE-2.0      | File: LICENSE-COMMERCIAL             |
+  |-------------------------------+--------------------------------------|
+  | OS foundation, HAL, IPC,      | WAMR integration layer               |
+  | native C/C++ app APIs,        | Dynamic app download & installation  |
+  | system services, UI,          | App-store connectivity               |
+  | AI service interfaces         | Package signing & certificates       |
+  |                               | Certification program & services     |
+  |-------------------------------+--------------------------------------|
+  | Bake-in apps only.            | Full-featured OS for commercial      |
+  | No dynamic install,           | products.                            |
+  | no sideloading.               |                                      |
+  ------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+1. LALANDEOS CORE — APACHE LICENSE 2.0
+--------------------------------------------------------------------------------
+
+The LalandeOS Core (operating system foundation, hardware abstraction,
+native application APIs, system services, IPC, UI foundations, and AI
+service interfaces) is planned for release under the Apache License,
+Version 2.0. See LICENSE-APACHE-2.0 for the full license text.
+
+Under this license you may freely use, modify, and distribute LalandeOS
+Core, including in commercial products, provided you comply with the
+Apache License 2.0 terms (including preservation of copyright notices
+and the license text).
+
+Note: LalandeOS Core builds do NOT include dynamic application
+download, runtime installation, sideloading, or app-store access.
+Applications for Core-only builds must be baked into the firmware
+image.
+
+--------------------------------------------------------------------------------
+2. LALANDEOS APPLICATION PLATFORM — COMMERCIAL LICENSE
+--------------------------------------------------------------------------------
+
+The LalandeOS Application Platform (WAMR integration, dynamic
+application delivery and lifecycle management, app-store connectivity,
+signing and certificate validation, certification workflows, and
+related managed services) is proprietary software available under the
+LalandeOS Commercial License. See LICENSE-COMMERCIAL.
+
+A commercial license is required to ship products that include the
+dynamic application platform.
+Contact licensing@lalandeos.com for a commercial license.
+
+--------------------------------------------------------------------------------
+3. THIRD-PARTY COMPONENTS
+--------------------------------------------------------------------------------
+
+LalandeOS incorporates independent third-party open-source software,
+which remains governed by its own licenses:
+
+  - WAMR (WebAssembly Micro Runtime) — Apache License 2.0,
+    copyright its respective owners (Intel Corporation and contributors).
+    LalandeOS does not claim ownership of WAMR and does not charge a
+    license fee for WAMR itself. Commercial terms apply only to
+    LalandeOS-developed integration, platform components,
+    certification, and services.
+
+  - FreeRTOS — MIT License, copyright Amazon Web Services and
+    contributors. Used as the OS kernel foundation.
+
+See the respective component directories for their license texts.
+
+--------------------------------------------------------------------------------
+4. TRADEMARKS
+--------------------------------------------------------------------------------
+
+"LalandeOS" and the LalandeOS logo are trademarks of Worldcom Asia Limited.
+Neither the Apache License 2.0 nor the LalandeOS Commercial License grants
+any right to use these trademarks beyond truthful, non-misleading descriptive
+statements, except as expressly agreed in writing.
+
+See the commercial license for trademark terms applicable to licensed products.
+
+--------------------------------------------------------------------------------
+5. WHICH LICENSE APPLIES TO WHAT
+--------------------------------------------------------------------------------
+
+If you received LalandeOS Core source code: the Apache License 2.0
+applies (LICENSE-APACHE-2.0).
+
+If you received the LalandeOS Application Platform (including any
+binary or source distribution of the dynamic application components,
+store modules, or signing tools): the LalandeOS Commercial License
+applies (LICENSE-COMMERCIAL), in addition to the Apache License 2.0
+for the Core components included therein.
+
+In case of conflict between this overview and the actual license
+texts, the license texts govern. This overview is informational only
+and is not itself a license.
+
+--------------------------------------------------------------------------------
+6. QUESTIONS
+--------------------------------------------------------------------------------
+
+Open-source licensing questions: licensing@lalandeos.com or repective
+open-source software creators / maintainers / license holders.
+
+Commercial licensing: licensing@lalandeos.com
+
+================================================================================
