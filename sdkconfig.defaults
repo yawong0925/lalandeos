@@ -1,0 +1,9 @@
+# LalandeOS defaults — applied on first `idf.py build`, then saved to sdkconfig.
+# Target: Metalio E-Ink 4 (ESP32-S3, 16MB flash, octal PSRAM).
+CONFIG_IDF_TARGET="esp32s3"
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_USE_MALLOC=y
+CONFIG_SPIRAM_MODE_OCT=y
+# LVGL mono (I1) is selected via the component manifest / adapter config,
+# not here. Do not enable color LCD defaults for this e-ink target.

@@ -1,0 +1,20 @@
+# LalandeOS fork — component dependencies, copied from CloudZao's
+# main/idf_component.yml (see reference/cloudzao-idf_component.yml) and
+# trimmed to what the fork actually uses. Managed components are fetched
+# by the ESP-IDF component manager at build time; they are NOT vendored
+# here except esp-ml307 and esp-wifi-connect in ../components/.
+dependencies:
+  lvgl/lvgl: ==9.5.0
+  espressif/esp_lvgl_adapter: ==0.6.3
+  espressif/esp_lcd_touch_cst816s: ^1.0.6
+  espressif/esp_io_expander_tca95xx_16bit: ^2.0.0
+  espressif/esp_lcd_panel_io_additions: ^1.0.1
+  # esp_lvgl_port is vendored in CloudZao with a COLOR_DEPTH_1 patch.
+  # The fork uses esp_lvgl_adapter's mono path instead; if the adapter's
+  # mono path requires that patch at build time, vendor it then — do not
+  # silently add it now.
+  # UVC camera needs ESP-IDF USB host / UVC (esp_usb / uvc_host) via the
+  # IDF itself on ESP32-S3; no extra managed component is listed upstream
+  # for it. The BT module needs no BT stack: it is UART AT, not ESP BT.
+  # 4G modem: components/esp-ml307 (vendored) + 78/uart-uhci (managed).
+  78/uart-uhci: ~0.2.1
