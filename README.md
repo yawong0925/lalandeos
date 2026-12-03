@@ -70,7 +70,7 @@ This tree has NOT been compiled in the workspace it was prepared in
 ## License / attribution
 
 Upstream CloudZao files in this tree remain under their original
-MIT license — see `LICENSE` (Copyright (c) 2026 CloudZao). New
+MIT license — see `LICENSE-CloudZao-MIT` (Copyright (c) 2026 CloudZao). New
 LalandeOS files under `main/lalande/` are LalandeOS code; their
 license is to be confirmed with the LalandeOS dual-license decision
 (Core Apache 2.0 / Application Platform proprietary, as decided
